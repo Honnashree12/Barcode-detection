@@ -1,0 +1,9 @@
+image_name,code_type,code_value,product_name,price,brand
+b1.jpg,BARCODE,22128089,Unknown Product,N/A,N/A
+b1.jpg,BARCODE,28126089,Unknown Product,N/A,N/A
+b3.png,N/A,No code detected,N/A,N/A,N/A
+b4.png,N/A,No code detected,N/A,N/A,N/A
+barcode.jpg,N/A,No code detected,N/A,N/A,N/A
+qr.webp,QRCODE,bar code,Unknown Product,N/A,N/A
+sample_barcode_like.jpg,N/A,No code detected,N/A,N/A,N/A
+sample_qr_like.jpg,N/A,No code detected,N/A,N/A,N/A

@@ -1,0 +1,10 @@
+opencv-python
+opencv-contrib-python
+numpy
+matplotlib
+streamlit
+ultralytics
+pandas
+reportlab
+pytest
+pytesseract
